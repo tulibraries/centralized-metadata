@@ -59,6 +59,8 @@ group :development, :test do
   gem "debug", platforms: %i[ mri mingw x64_mingw ]
   gem "pry-rails"
   gem "rspec-rails"
+  gem "simplecov", require: false
+  gem "simplecov-lcov", require: false
 end
 
 group :development do

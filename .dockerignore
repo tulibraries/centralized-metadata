@@ -15,3 +15,5 @@ README.md
 .ruby-version
 /config/master.key
 credentials.yml.enc
+
+/coverage
