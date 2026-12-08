@@ -9,17 +9,17 @@ USER 0
 ARG RAILS_ENV=production
 
 RUN apk add -U --no-cache \
-      bash=5.3.9-r1 \
+      bash=5.3.9-r2 \
       tzdata=2026f-r0 \
-      postgresql17-client=17.12-r0 \
-      gcompat=1.1.0-r4 \
+      postgresql17-client=17.12-r1 \
+      gcompat=1.1.0-r5 \
       libxslt=1.1.43-r4 \
       libstdc++=15.2.0-r5 && \
     apk add -U --no-cache --virtual build-dependencies \
       build-base=0.5-r4 \
-      git=2.54.1-r0 \
-      yaml-dev=0.2.5-r2 \
-      postgresql17-dev=17.12-r0 \
+      git=2.56.1-r0 \
+      yaml-dev=0.2.7-r0 \
+      postgresql17-dev=17.12-r1 \
       libxslt-dev=1.1.43-r4 && \
     bundle config set --local without "development test" && \
     bundle install --jobs=8 && \
