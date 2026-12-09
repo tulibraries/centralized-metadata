@@ -14,7 +14,7 @@ RUN apk add -U --no-cache \
       postgresql17-client=17.12-r1 \
       gcompat=1.1.0-r5 \
       libxslt=1.1.43-r4 \
-      libstdc++=15.2.0-r5 && \
+      libstdc++=15.2.0-r9 && \
     apk add -U --no-cache --virtual build-dependencies \
       build-base=0.5-r4 \
       git=2.56.1-r0 \
