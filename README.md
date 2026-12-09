@@ -1,5 +1,7 @@
 # Centralized Metadata Repository
 
+[![Coverage Status](https://coveralls.io/repos/github/tulibraries/centralized-metadata/badge.svg?branch=main)](https://coveralls.io/github/tulibraries/centralized-metadata?branch=main)
+
 An API built with Rails that stores name authority records with corresponding local metadata.
 
 See also https://github.com/tulibraries/centralized-metadata-dags. 
@@ -29,9 +31,9 @@ If postgresql is not running then start it with:
 brew services start postgresql
 ```
 
-Make sure you have a DB user called "posgres" that can be used to run the app.  On Macs you can use the following command:
+Make sure you have a DB user called "postgres" that can be used to run the app.  On Macs you can use the following command:
 
-``
+```
 createuser --superuser postgres
 ```
 
