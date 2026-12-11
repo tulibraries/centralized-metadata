@@ -88,6 +88,8 @@ GEM
     bigdecimal (4.1.3)
     bootsnap (1.26.2)
       msgpack (~> 1.5)
+    brakeman (8.1.1)
+      racc
     builder (3.3.0)
     byebug (13.0.0)
       reline (>= 0.6.0)
@@ -425,6 +427,7 @@ DEPENDENCIES
   active_model_serializers
   api-pagination (~> 7.1)
   bootsnap
+  brakeman
   byebug
   capybara
   cgi (>= 0.4.2)
