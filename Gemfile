@@ -22,7 +22,7 @@ gem "rake"
 gem "rswag"
 gem "traject"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
-gem "unf_ext", "0.0.9.1"
+gem "unf_ext", "0.0.9.2"
 
 group :development, :test do
   gem "brakeman", require: false
